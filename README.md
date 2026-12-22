@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Arpit Gupta 👋
 
-<!--
-**arpit9520NIVEXA/arpit9520NIVEXA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder at Ariona Studio** — building CRM, ERP and SaaS products for growing businesses.
 
-Here are some ideas to get you started:
+- 🔭 Currently building CRM, ERP & SaaS products at Ariona Studio
+- 💻 Full-Stack Engineer with 6 years of experience
+- 🛠️ JavaScript · Node.js · React
+- 📍 Gurgaon, India · Working remotely, 40 hrs/week
+- 🌐 Portfolio: https://arionastudio.com/portfolio
+- 💼 LinkedIn: https://in.linkedin.com/in/arpitgupta001
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- CRM products for customer, sales and workflow management
+- ERP products for operations and business workflows
+- SaaS web applications, APIs and responsive interfaces
